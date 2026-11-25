@@ -148,3 +148,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(store): clamp master and session volume changes between 0 and 100 -->
 <!-- commit-log: perf(strips): pre-calculate dB labels on fader position updates -->
 <!-- commit-log: style(devices): polish default audio device indicator badge and typography -->
+<!-- commit-log: fix(strips): format long application names with responsive ellipsis truncation -->
