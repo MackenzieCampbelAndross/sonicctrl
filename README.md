@@ -153,3 +153,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(lint): verify zero typescript compilation warnings under strict mode -->
 <!-- commit-log: feat(ui): add tooltips to solo, mute, and pan balance slider controls -->
 <!-- commit-log: test(integration): verify multi-channel balance routing across disparate devices -->
+<!-- commit-log: docs(readme): add visual audio mixer screenshot previews and usage instructions -->
