@@ -135,3 +135,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(strips): refine green-yellow-red LED peak meter gradient color stops -->
 <!-- commit-log: fix(store): ensure solo state isolates active channels during master volume shifts -->
 <!-- commit-log: feat(presets): expand gaming profile with footsteps high-mid frequency curve -->
+<!-- commit-log: test(mixer): verify negative decibel conversion accurately reflects zero level -->
