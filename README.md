@@ -137,3 +137,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(presets): expand gaming profile with footsteps high-mid frequency curve -->
 <!-- commit-log: test(mixer): verify negative decibel conversion accurately reflects zero level -->
 <!-- commit-log: style(header): polish master volume slider glow and output device selector -->
+<!-- commit-log: fix(devices): handle unplugged audio endpoints gracefully with fallback -->
