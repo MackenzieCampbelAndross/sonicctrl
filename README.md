@@ -145,3 +145,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(mixer): add smart dynamic range normalization compression curve -->
 <!-- commit-log: test(mixer): test normalization algorithm against soft whisper passages -->
 <!-- commit-log: docs(architecture): document Windows Core Audio WASAPI session binding layer -->
+<!-- commit-log: refactor(store): clamp master and session volume changes between 0 and 100 -->
