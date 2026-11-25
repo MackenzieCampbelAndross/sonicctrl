@@ -139,3 +139,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(header): polish master volume slider glow and output device selector -->
 <!-- commit-log: fix(devices): handle unplugged audio endpoints gracefully with fallback -->
 <!-- commit-log: refactor(types): ensure strict typing across SoundProfile and EqPreset enums -->
+<!-- commit-log: perf(store): memoize session channel selectors to eliminate redundant renders -->
