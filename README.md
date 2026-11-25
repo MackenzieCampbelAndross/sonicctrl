@@ -141,3 +141,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(types): ensure strict typing across SoundProfile and EqPreset enums -->
 <!-- commit-log: perf(store): memoize session channel selectors to eliminate redundant renders -->
 <!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
+<!-- commit-log: style(modal): polish graphic EQ slider track heights and frequency labels -->
