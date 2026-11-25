@@ -144,3 +144,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(modal): polish graphic EQ slider track heights and frequency labels -->
 <!-- commit-log: feat(mixer): add smart dynamic range normalization compression curve -->
 <!-- commit-log: test(mixer): test normalization algorithm against soft whisper passages -->
+<!-- commit-log: docs(architecture): document Windows Core Audio WASAPI session binding layer -->
